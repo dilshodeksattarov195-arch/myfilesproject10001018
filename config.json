@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cartsync",
+        "uuid": 5948174,
+        "checksum": "c64npc"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "production"
+    }
+}
